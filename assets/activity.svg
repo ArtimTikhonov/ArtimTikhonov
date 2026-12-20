@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="168" viewBox="0 0 900 168" font-family="DejaVu Sans, sans-serif" fill="#c9d8ed" text-anchor="middle"><title>Активность на GitHub с января по 20 декабря 2026 года, накопительный итог</title>
+<rect width="900" height="168" rx="16" fill="#101722"/>
+<text x="28" y="34" text-anchor="start" font-size="18" font-weight="bold">Активность на GitHub</text><text x="872" y="34" text-anchor="end" font-size="15" fill="#96adc9">на 20 декабря 2026</text>
+<text x="43" y="149" font-size="14" fill="#96adc9">янв</text>
+<text x="117" y="149" font-size="14" fill="#96adc9">фев</text>
+<text x="191" y="149" font-size="14" fill="#96adc9">мар</text>
+<text x="265" y="149" font-size="14" fill="#96adc9">апр</text>
+<text x="339" y="149" font-size="14" fill="#96adc9">май</text>
+<text x="413" y="149" font-size="14" fill="#96adc9">июн</text>
+<text x="487" y="149" font-size="14" fill="#96adc9">июл</text>
+<text x="561" y="149" font-size="14" fill="#96adc9">авг</text>
+<circle cx="561" cy="116.5" r="5" fill="#ffae72"/><text x="561" y="105.5" font-size="15">1</text>
+<text x="635" y="149" font-size="14" fill="#96adc9">сен</text>
+<text x="709" y="149" font-size="14" fill="#96adc9">окт</text>
+<text x="783" y="149" font-size="14" fill="#96adc9">ноя</text>
+<circle cx="783" cy="112.0" r="5" fill="#ffae72"/><text x="783" y="101.0" font-size="15">2</text>
+<text x="857" y="149" font-size="14" fill="#96adc9">дек</text>
+<circle cx="857" cy="62.5" r="5" fill="#ffae72"/><text x="857" y="51.5" font-size="15">13</text>
+<polyline points="43,121.0 117,121.0 191,121.0 265,121.0 339,121.0 413,121.0 487,121.0 561,116.5 635,116.5 709,116.5 783,112.0 857,62.5" fill="none" stroke="#70d7ff" stroke-width="2.5"/>
+<text x="28" y="59" text-anchor="start" font-size="14" fill="#96adc9">Количество вкладов с начала года</text>
+</svg>
